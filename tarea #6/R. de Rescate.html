@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Animales Rescatados - GALLETA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>RESCATE ANIMAL GALLETA</h1>
+        <h2>Registro de Animales Rescatados</h2>
+        <p>
+            Formulario para registrar animales rescatados de diferentes
+            especies dentro y fuera de la zona urbana.
+        </p>
+
+        <nav>
+            <ul>
+                <li><a href="Index.html">Inicio</a></li>
+                <li><a href="Cuidados.html">Cuidados de Animales</a></li>
+                <li><a href="Rescate.html">Reportar un Rescate</a></li>
+                <li><a href="Sugerencias.html">Sugerencias</a></li>
+                <li><a href="Registro.html">Registrate</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Formulario de Registro del Animal</h2>
+            <p>
+                Complete los siguientes datos para mantener un registro
+                organizado de cada animal rescatado.
+            </p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>1. Identificación del animal</legend>
+
+                    <label for="codigo">Código de registro:</label><br>
+                    <input type="text" id="codigo" name="codigo"
+                        placeholder="Ej. RA-001" required>
+                    <br><br>
+
+                    <label for="fecha">Fecha del rescate:</label><br>
+                    <input type="date" id="fecha" name="fecha" required>
+                    <br><br>
+
+                    <label for="hora">Hora del rescate:</label><br>
+                    <input type="time" id="hora" name="hora">
+                    <br><br>
+
+                    <label for="especie">Especie del animal:</label><br>
+                    <select id="especie" name="especie" required>
+                        <option value="">Seleccione una especie</option>
+                        <option value="perro">Perro</option>
+                        <option value="gato">Gato</option>
+                        <option value="ave">Ave</option>
+                        <option value="reptil">Reptil</option>
+                        <option value="mamifero">Mamífero silvestre</option>
+                        <option value="roedor">Roedor</option>
+                        <option value="animal_acuatico">Animal acuático</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                    <br><br>
+
+                    <label for="nombre_animal">Nombre del animal (si tiene):</label><br>
+                    <input type="text" id="nombre_animal" name="nombre_animal"
+                        placeholder="Ej. Max">
+                    <br><br>
+
+                    <label for="raza">Raza o tipo de especie:</label><br>
+                    <input type="text" id="raza" name="raza"
+                        placeholder="Ej. Mestizo, loro, iguana">
+                    <br><br>
+
+                    <label for="sexo">Sexo:</label><br>
+                    <select id="sexo" name="sexo">
+                        <option value="">Seleccione</option>
+                        <option value="macho">Macho</option>
+                        <option value="hembra">Hembra</option>
+                        <option value="desconocido">Desconocido</option>
+                    </select>
+                    <br><br>
+
+                    <label for="edad_animal">Edad aproximada:</label><br>
+                    <input type="text" id="edad_animal" name="edad_animal"
+                        placeholder="Ej. 2 años, 6 meses o desconocida">
+                    <br><br>
+
+                    <label for="color">Color y características físicas:</label><br>
+                    <textarea id="color" name="color" rows="3"
+                        placeholder="Describa el tamaño, color, marcas o características del animal."></textarea>
+                    <br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>2. Ubicación del rescate</legend>
+
+                    <label>Zona donde fue encontrado:</label><br>
+
+                    <input type="radio" id="urbana" name="zona"
+                        value="urbana" required>
+                    <label for="urbana">Zona urbana</label><br>
+
+                    <input type="radio" id="rural" name="zona"
+                        value="rural">
+                    <label for="rural">Zona rural</label><br>
+
+                    <input type="radio" id="silvestre" name="zona"
+                        value="silvestre">
+                    <label for="silvestre">Zona natural o silvestre</label>
+                    <br><br>
+
+                    <label for="provincia">Provincia:</label><br>
+                    <input type="text" id="provincia" name="provincia"
+                        placeholder="Ej. Manabí" required>
+                    <br><br>
+
+                    <label for="ciudad">Ciudad o cantón:</label><br>
+                    <input type="text" id="ciudad" name="ciudad"
+                        placeholder="Ej. Portoviejo" required>
+                    <br><br>
+
+                    <label for="sector">Sector o comunidad:</label><br>
+                    <input type="text" id="sector" name="sector"
+                        placeholder="Ej. Centro, parroquia o comunidad">
+                    <br><br>
+
+                    <label for="direccion">Dirección o ubicación específica:</label><br>
+                    <textarea id="direccion" name="direccion" rows="3"
+                        placeholder="Indique calles, referencias o lugar donde fue encontrado."
+                        required></textarea>
+                    <br><br>
+
+                    <label for="coordenadas">Coordenadas geográficas (opcional):</label><br>
+                    <input type="text" id="coordenadas" name="coordenadas"
+                        placeholder="Ej. Latitud y longitud">
+                    <br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>3. Estado y condición del animal</legend>
+
+                    <label for="estado">Estado al momento del rescate:</label><br>
+                    <select id="estado" name="estado" required>
+                        <option value="">Seleccione el estado</option>
+                        <option value="saludable">Aparentemente saludable</option>
+                        <option value="herido">Herido</option>
+                        <option value="enfermo">Enfermo</option>
+                        <option value="desnutrido">Desnutrido</option>
+                        <option value="abandonado">Abandonado</option>
+                        <option value="atrapado">Atrapado o en peligro</option>
+                        <option value="desconocido">No determinado</option>
+                    </select>
+                    <br><br>
+
+                    <label for="lesiones">Lesiones o síntomas observados:</label><br>
+                    <textarea id="lesiones" name="lesiones" rows="3"
+                        placeholder="Describa las condiciones observadas."></textarea>
+                    <br><br>
+
+                    <label for="atencion">Atención recibida:</label><br>
+                    <textarea id="atencion" name="atencion" rows="3"
+                        placeholder="Ej. Evaluación veterinaria, hidratación o traslado."></textarea>
+                    <br><br>
+
+                    <label for="veterinario">Centro veterinario o responsable de atención:</label><br>
+                    <input type="text" id="veterinario" name="veterinario"
+                        placeholder="Nombre del centro o profesional">
+                    <br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>4. Información del rescate y seguimiento</legend>
+
+                    <label for="responsable">Nombre del responsable del rescate:</label><br>
+                    <input type="text" id="responsable" name="responsable"
+                        placeholder="Nombre completo" required>
+                    <br><br>
+
+                    <label for="contacto">Teléfono de contacto:</label><br>
+                    <input type="tel" id="contacto" name="contacto"
+                        placeholder="Ej. 0991234567"
+                        pattern="[0-9]{10}"
+                        title="Ingrese un teléfono de 10 dígitos">
+                    <br><br>
+
+                    <label for="destino">Destino actual del animal:</label><br>
+                    <select id="destino" name="destino" required>
+                        <option value="">Seleccione el destino</option>
+                        <option value="refugio">Refugio temporal</option>
+                        <option value="veterinaria">Centro veterinario</option>
+                        <option value="adopcion">En proceso de adopción</option>
+                        <option value="liberacion">Liberación autorizada</option>
+                        <option value="hogar">Hogar de acogida</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                    <br><br>
+
+                    <label for="seguimiento">Observaciones y seguimiento:</label><br>
+                    <textarea id="seguimiento" name="seguimiento" rows="4"
+                        placeholder="Describa los cuidados pendientes, evolución y seguimiento del animal."></textarea>
+                    <br><br>
+
+                    <label>
+                        <input type="checkbox" name="autorizacion" value="si">
+                        Confirmo que la información registrada es correcta.
+                    </label>
+                    <br><br>
+
+                </fieldset>
+
+                <button type="submit">Guardar Registro</button>
+                <button type="reset">Limpiar Formulario</button>
+
+            </form>
+        </section>
+
+        <section>
+            <h2>Tabla de Control de Animales Rescatados</h2>
+            <p>
+                Ejemplo de cómo organizar los registros de los animales
+                atendidos por el refugio.
+            </p>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Fecha</th>
+                        <th>Especie</th>
+                        <th>Zona</th>
+                        <th>Estado</th>
+                        <th>Destino</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>RA-001</td>
+                        <td>2026-12-01</td>
+                        <td>Perro</td>
+                        <td>Urbana</td>
+                        <td>Abandonado</td>
+                        <td>Refugio temporal</td>
+                    </tr>
+
+                    <tr>
+                        <td>RA-002</td>
+                        <td>2026-12-02</td>
+                        <td>Ave</td>
+                        <td>Rural</td>
+                        <td>Herido</td>
+                        <td>Centro veterinario</td>
+                    </tr>
+
+                    <tr>
+                        <td>RA-003</td>
+                        <td>2026-12-03</td>
+                        <td>Gato</td>
+                        <td>Urbana</td>
+                        <td>Desnutrido</td>
+                        <td>Hogar de acogida</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Muy Importante</h2>
+            <p>
+                Recuerda: Los animales silvestres deben ser atendidos por personal
+                capacitado y autoridades competentes. No se debe manipular,
+                capturar ni trasladar fauna silvestre sin autorización y los conocimientos del caso.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>
+            &copy; 2026 Rescate Animal GALLETA.
+            DESARROLLO DE SISTEMAS INFORMÁTICOS (TI-ON LINE).
+            Todos los derechos reservados.
+        </p>
+    </footer>
+
+</body>
+</html>

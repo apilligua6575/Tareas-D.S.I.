@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte de Rescate Animal - GALLETA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>Hoja de Reporte y Rescate</h1>
+
+        <p>
+            Utiliza este formulario para reportar un animal doméstico
+            abandonado, herido o un animal salvaje que necesite ayuda.
+        </p>
+
+        <!-- BARRA DE NAVEGACIÓN -->
+        <nav>
+            <ul>
+                <li><a href="Index.html">Volver al Inicio</a></li>
+                <li><a href="Cuidados.html">Cuidados de Animales</a></li>
+                <li><a href="Sugerencias.html">Sugerencias</a></li>
+                <li><a href="R. de Rescate.html">Registro de A. Rescatados</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <h2>Formulario de Reporte Animal</h2>
+
+        <form action="#" method="post">
+
+            <!-- BLOQUE 1: DATOS DE QUIEN REPORTA -->
+            <section>
+                <fieldset>
+                    <legend>
+                        <h3>1. Datos de la persona que reporta</h3>
+                    </legend>
+
+                    <label for="reportante">Nombre completo:</label><br>
+                    <input
+                        type="text"
+                        id="reportante"
+                        name="reportante"
+                        placeholder="Escribe tu nombre completo"
+                        required
+                    >
+                    <br><br>
+
+                    <label for="telefono">Teléfono (urgencias):</label><br>
+                    <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        placeholder="Ej. 0991234567"
+                        pattern="[0-9]{10}"
+                        required
+                    >
+                    <br><br>
+
+                    <label for="fecha">Fecha y hora del avistamiento:</label><br>
+                    <input
+                        type="datetime-local"
+                        id="fecha"
+                        name="fecha"
+                        required
+                    >
+                </fieldset>
+            </section>
+
+            <br>
+
+            <!-- BLOQUE 2: UBICACIÓN DEL RESCATE -->
+            <section>
+                <fieldset>
+                    <legend>
+                        <h3>2. Ubicación exacta del animal</h3>
+                    </legend>
+
+                    <label for="ciudad">Ciudad, parroquia o sector:</label><br>
+                    <input
+                        type="text"
+                        id="ciudad"
+                        name="ciudad"
+                        placeholder="Ej. Centro, parque principal, vía rural..."
+                        required
+                    >
+                    <br><br>
+
+                    <label for="direccion">Una referencia válida:</label><br>
+                    <textarea
+                        id="direccion"
+                        name="direccion"
+                        rows="3"
+                        cols="50"
+                        placeholder="Calle principal, intersección o punto de referencia cercano..."
+                        required
+                    ></textarea>
+                </fieldset>
+            </section>
+
+            <br>
+
+            <!-- BLOQUE 3: DATOS Y ESTADO DEL ANIMAL -->
+            <section>
+                <fieldset>
+                    <legend>
+                        <h3>3. Información y estado del animal</h3>
+                    </legend>
+
+                    <p><b>Clasificación del animal:</b></p>
+
+                    <input
+                        type="radio"
+                        id="domestico"
+                        name="clasificacion"
+                        value="domestico"
+                        required
+                    >
+                    <label for="domestico">
+                        Animal doméstico (perro, gato, ave de corral, etc.)
+                    </label>
+                    <br>
+
+                    <input
+                        type="radio"
+                        id="salvaje"
+                        name="clasificacion"
+                        value="salvaje"
+                    >
+                    <label for="salvaje">
+                        Animal salvaje o silvestre (zarigüeya, serpiente,
+                        ave silvestre, etc.)
+                    </label>
+                    <br><br>
+
+                    <label for="especie">
+                        Especie o descripción física:
+                    </label><br>
+
+                    <input
+                        type="text"
+                        id="especie"
+                        name="especie"
+                        placeholder="Ej. Perro mediano color café..."
+                        required
+                    >
+                    <br><br>
+
+                    <label for="urgencia">Nivel de urgencia:</label><br>
+
+                    <select id="urgencia" name="urgencia" required>
+                        <option value="">
+                            -- Selecciona el estado del animal --
+                        </option>
+
+                        <option value="critico">
+                            Crítico (atropellado, sangrando o inconsciente)
+                        </option>
+
+                        <option value="herido">
+                            Herido leve o atrapado sin poder salir
+                        </option>
+
+                        <option value="peligro">
+                            En zona de peligro (autopista, cables o zona urbana)
+                        </option>
+
+                        <option value="abandono">
+                            Abandonado o perdido (aparentemente sano)
+                        </option>
+                    </select>
+                    <br><br>
+
+                    <label for="detalles">
+                        Detalles adicionales de la situación:
+                    </label><br>
+
+                    <textarea
+                        id="detalles"
+                        name="detalles"
+                        rows="5"
+                        cols="50"
+                        placeholder="Describe si el animal es agresivo, si tiene crías, si lleva collar o cómo ocurrió el accidente..."
+                        required
+                    ></textarea>
+                    <br><br>
+
+                    <input
+                        type="checkbox"
+                        id="resguardo"
+                        name="resguardo"
+                        value="si"
+                    >
+
+                    <label for="resguardo">
+                        El animal está temporalmente bajo resguardo seguro
+                        mientras llega ayuda.
+                    </label>
+
+                </fieldset>
+            </section>
+
+            <br>
+
+            <!-- BOTONES DEL FORMULARIO -->
+            <section>
+                <button type="submit">Enviar Reporte</button>
+                <button type="reset">Borrar Reporte</button>
+            </section>
+
+        </form>
+
+        <!-- RECOMENDACIÓN DE SEGURIDAD -->
+        <section>
+            <h3>Nota Importante</h3>
+
+            <p>
+                Si se trata de un animal salvaje herido o peligroso,
+                mantén una distancia segura y no intentes manipularlo
+                sin el equipo adecuado. Contacta con personal especializado.
+            </p>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>
+            &copy; 2026 Refugio Rescate Animal GALLETA.
+            Desarrollo de Sistemas Informáticos (TI-ON LINE).
+            Todos los derechos reservados.
+        </p>
+    </footer>
+
+</body>
+</html>
