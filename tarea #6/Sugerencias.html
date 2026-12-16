@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buzón de Sugerencias - GALLETA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>Hoja de Sugerencias y Comentarios</h1>
+
+        <p>
+            Tu opinión nos ayuda a mejorar. Por favor, completa el
+            siguiente formulario con tus ideas o recomendaciones.
+        </p>
+
+        <!-- BARRA DE NAVEGACIÓN -->
+        <nav>
+            <ul>
+                <li><a href="Index.html">Inicio</a></li>
+                <li><a href="Cuidados.html">Cuidados de Animales</a></li>
+                <li><a href="Rescate.html">Reportar un Rescate</a></li>
+                <li><a href="R. de Rescate.html">Registro de A. Rescatados</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <h2>Formulario de Sugerencias</h2>
+
+        <form action="#" method="post">
+
+            <!-- BLOQUE 1: DATOS DEL VISITANTE -->
+            <section>
+                <fieldset>
+                    <legend>
+                        <h3>1. Datos del visitante</h3>
+                    </legend>
+
+                    <label for="nombre">Nombre completo:</label><br>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        name="nombre"
+                        placeholder="Escribe tu nombre"
+                        required
+                    >
+                    <br><br>
+
+                    <label for="telefono">Teléfono:</label><br>
+
+                    <input
+                        type="tel"
+                        id="telefono"
+                        name="telefono"
+                        placeholder="Ej. 0991234567"
+                        pattern="[0-9]{10}"
+                    >
+                    <br><br>
+
+                    <label for="correo">
+                        Correo electrónico (opcional):
+                    </label><br>
+
+                    <input
+                        type="email"
+                        id="correo"
+                        name="correo"
+                        placeholder="ejemplo@correo.com"
+                    >
+
+                </fieldset>
+            </section>
+
+            <br>
+
+            <!-- BLOQUE 2: DETALLES DE LA SUGERENCIA -->
+            <section>
+                <fieldset>
+                    <legend>
+                        <h3>2. Detalles de tu sugerencia</h3>
+                    </legend>
+
+                    <label for="motivo">Tipo de comentario:</label><br>
+
+                    <select id="motivo" name="motivo" required>
+                        <option value="">-- Selecciona una opción --</option>
+                        <option value="sugerencia">
+                            Sugerencia de mejora
+                        </option>
+                        <option value="contenido">
+                            Solicitar información nueva
+                        </option>
+                        <option value="error">
+                            Reportar un error
+                        </option>
+                        <option value="felicitacion">
+                            Felicitación o agradecimiento
+                        </option>
+                    </select>
+
+                    <br><br>
+
+                    <h3>
+                        ¿Cómo calificarías la información de nuestra página?
+                    </h3>
+
+                    <input
+                        type="radio"
+                        id="excelente"
+                        name="calificacion"
+                        value="excelente"
+                        required
+                    >
+                    <label for="excelente">Excelente</label>
+                    <br>
+
+                    <input
+                        type="radio"
+                        id="buena"
+                        name="calificacion"
+                        value="buena"
+                    >
+                    <label for="buena">Buena</label>
+                    <br>
+
+                    <input
+                        type="radio"
+                        id="regular"
+                        name="calificacion"
+                        value="regular"
+                    >
+                    <label for="regular">Regular</label>
+                    <br>
+
+                    <input
+                        type="radio"
+                        id="mala"
+                        name="calificacion"
+                        value="mala"
+                    >
+                    <label for="mala">Necesita mejorar</label>
+
+                    <br><br>
+
+                    <label for="mensaje">
+                        Escribe aquí tu sugerencia:
+                    </label>
+                    <br>
+
+                    <textarea
+                        id="mensaje"
+                        name="mensaje"
+                        rows="6"
+                        cols="50"
+                        placeholder="Escribe aquí tu comentario o recomendación..."
+                        required
+                    ></textarea>
+
+                    <br><br>
+
+                    <input
+                        type="checkbox"
+                        id="respuesta"
+                        name="respuesta"
+                        value="si"
+                    >
+
+                    <label for="respuesta">
+                        Deseo recibir una respuesta en mi correo electrónico.
+                    </label>
+
+                </fieldset>
+            </section>
+
+            <br>
+
+            <!-- BOTONES -->
+            <section>
+                <button type="submit">Enviar sugerencia</button>
+                <button type="reset">Limpiar</button>
+            </section>
+
+        </form>
+
+        <!-- MENSAJE FINAL -->
+        <section>
+            <p>
+                Gracias por tomarte el tiempo de compartir tus sugerencias
+                con nosotros. Tu aporte es muy valioso.
+            </p>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p>
+            &copy; 2026 Refugio Rescate Animal GALLETA.
+            Desarrollo de Sistemas Informáticos (TI-ON LINE).
+            Todos los derechos reservados.
+        </p>
+    </footer>
+
+</body>
+</html>
