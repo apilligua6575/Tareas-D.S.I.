@@ -1,0 +1,505 @@
+
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Biblioteca de componentes UI Kit para un sistema de gestión, desarrollada con HTML5 y CSS3 puro.">
+
+    <title>UI Kit | Sistema de Gestión</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
+    <header class="header">
+        <nav class="navbar" aria-label="Navegación principal">
+
+            <a href="#inicio" class="logo">
+                UI <span>KIT</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#botones">Botones</a></li>
+                <li><a href="#formularios">Formularios</a></li>
+                <li><a href="#tarjetas">Tarjetas</a></li>
+                <li><a href="#alertas">Alertas</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main id="inicio">
+
+        <!-- PRESENTACIÓN -->
+        <section class="hero">
+
+            <span class="hero-label">BIBLIOTECA DE COMPONENTES</span>
+
+            <h1>Sistema de Gestión</h1>
+
+            <p>
+                Una colección de componentes reutilizables desarrollados
+                con HTML5 y CSS3 puro, diseñada para mantener una
+                identidad visual consistente, moderna y accesible.
+            </p>
+
+            <a href="#componentes" class="btn btn-primary">
+                Explorar componentes
+            </a>
+
+        </section>
+
+        <!-- INTRODUCCIÓN -->
+        <section class="section-intro" id="componentes">
+
+            <h2>Componentes de interfaz</h2>
+
+            <p>
+                Este sistema reúne elementos visuales que pueden
+                reutilizarse en diferentes módulos de una aplicación
+                de gestión.
+            </p>
+
+        </section>
+
+        <!-- 1. BOTONES -->
+        <section class="component-section" id="botones">
+
+            <div class="section-heading">
+                <span class="section-number">01</span>
+                <div>
+                    <h2>Botones</h2>
+                    <p>Componentes para ejecutar acciones dentro del sistema.</p>
+                </div>
+            </div>
+
+            <div class="component-card">
+
+                <h3>Variantes de botones</h3>
+
+                <p class="description">
+                    Cada botón utiliza una clase reutilizable
+                    y dispone de estados hover y focus.
+                </p>
+
+                <div class="button-group">
+
+                    <button type="button" class="btn btn-primary">
+                        Guardar cambios
+                    </button>
+
+                    <button type="button" class="btn btn-secondary">
+                        Cancelar
+                    </button>
+
+                    <button type="button" class="btn btn-danger">
+                        Eliminar registro
+                    </button>
+
+                </div>
+
+                <div class="code-description">
+                    Clases utilizadas:
+                    <code>.btn</code>
+                    <code>.btn-primary</code>
+                    <code>.btn-secondary</code>
+                    <code>.btn-danger</code>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 2. FORMULARIOS -->
+        <section class="component-section" id="formularios">
+
+            <div class="section-heading">
+                <span class="section-number">02</span>
+                <div>
+                    <h2>Formularios</h2>
+                    <p>Campos para registrar y administrar información.</p>
+                </div>
+            </div>
+
+            <div class="component-card">
+
+                <h3>Formulario de registro de casos</h3>
+
+                <p class="description">
+                    Ejemplo de formulario con campos de texto,
+                    correo electrónico, lista desplegable y área
+                    de descripción.
+                </p>
+
+                <form action="#" method="get">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="nombre">Nombre del responsable</label>
+
+                            <input
+                                type="text"
+                                id="nombre"
+                                name="nombre"
+                                placeholder="Ingrese el nombre"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="correo">Correo electrónico</label>
+
+                            <input
+                                type="email"
+                                id="correo"
+                                name="correo"
+                                placeholder="ejemplo@correo.com"
+                                required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="caso">Nombre del caso</label>
+
+                            <input
+                                type="text"
+                                id="caso"
+                                name="caso"
+                                placeholder="Ingrese el nombre del caso">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="prioridad">Nivel de prioridad</label>
+
+                            <select id="prioridad" name="prioridad">
+                                <option value="">Seleccione una prioridad</option>
+                                <option value="alta">Alta</option>
+                                <option value="media">Media</option>
+                                <option value="baja">Baja</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="descripcion">Descripción del caso</label>
+
+                            <textarea
+                                id="descripcion"
+                                name="descripcion"
+                                rows="4"
+                                placeholder="Escriba los detalles del caso"></textarea>
+                        </div>
+
+                    </div>
+
+                    <div class="form-actions">
+
+                        <button type="submit" class="btn btn-primary">
+                            Registrar caso
+                        </button>
+
+                        <button type="reset" class="btn btn-secondary">
+                            Limpiar formulario
+                        </button>
+
+                    </div>
+
+                </form>
+
+                <div class="code-description">
+                    Selectores utilizados:
+                    <code>input</code>
+                    <code>select</code>
+                    <code>textarea</code>
+                    <code>:focus</code>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 3. TARJETAS -->
+        <section class="component-section" id="tarjetas">
+
+            <div class="section-heading">
+                <span class="section-number">03</span>
+                <div>
+                    <h2>Tarjetas (Cards)</h2>
+                    <p>Contenedores reutilizables para presentar información.</p>
+                </div>
+            </div>
+
+            <div class="cards-grid">
+
+                <article class="card">
+
+                    <div class="card-icon icon-purple">01</div>
+
+                    <h3>Casos registrados</h3>
+
+                    <p class="card-number">125</p>
+
+                    <p>
+                        Total de casos almacenados
+                        en el sistema de gestión.
+                    </p>
+
+                    <span class="badge badge-baja">Actualizado</span>
+
+                </article>
+
+                <article class="card">
+
+                    <div class="card-icon icon-blue">02</div>
+
+                    <h3>Casos pendientes</h3>
+
+                    <p class="card-number">18</p>
+
+                    <p>
+                        Registros que todavía
+                        necesitan atención.
+                    </p>
+
+                    <span class="badge badge-media">En proceso</span>
+
+                </article>
+
+                <article class="card">
+
+                    <div class="card-icon icon-green">03</div>
+
+                    <h3>Casos resueltos</h3>
+
+                    <p class="card-number">107</p>
+
+                    <p>
+                        Casos que finalizaron
+                        correctamente.
+                    </p>
+
+                    <span class="badge badge-baja">Completado</span>
+
+                </article>
+
+            </div>
+
+            <div class="code-description">
+                Clase reutilizable:
+                <code>.card</code>
+                <code>.cards-grid</code>
+                Propiedades: box-shadow, border-radius y transition.
+            </div>
+
+        </section>
+
+        <!-- 4. BADGES -->
+        <section class="component-section" id="badges">
+
+            <div class="section-heading">
+                <span class="section-number">04</span>
+                <div>
+                    <h2>Badges de prioridad</h2>
+                    <p>Etiquetas para identificar la urgencia de los casos.</p>
+                </div>
+            </div>
+
+            <div class="component-card">
+
+                <h3>Niveles de prioridad</h3>
+
+                <p class="description">
+                    Las etiquetas permiten identificar visualmente
+                    la importancia de cada registro.
+                </p>
+
+                <div class="badge-group">
+
+                    <div class="badge-item">
+                        <span class="badge badge-alta">Alta</span>
+                        <p>Atención inmediata.</p>
+                    </div>
+
+                    <div class="badge-item">
+                        <span class="badge badge-media">Media</span>
+                        <p>Atención programada.</p>
+                    </div>
+
+                    <div class="badge-item">
+                        <span class="badge badge-baja">Baja</span>
+                        <p>Atención no urgente.</p>
+                    </div>
+
+                </div>
+
+                <div class="code-description">
+                    Clases:
+                    <code>.badge</code>
+                    <code>.badge-alta</code>
+                    <code>.badge-media</code>
+                    <code>.badge-baja</code>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 5. ALERTAS -->
+        <section class="component-section" id="alertas">
+
+            <div class="section-heading">
+                <span class="section-number">05</span>
+                <div>
+                    <h2>Alertas del sistema</h2>
+                    <p>Mensajes visuales para comunicar diferentes estados.</p>
+                </div>
+            </div>
+
+            <div class="component-card">
+
+                <h3>Estados de notificación</h3>
+
+                <div class="alert alert-success" role="status">
+                    ¡Operación exitosa! El registro se guardó correctamente.
+                </div>
+
+                <div class="alert alert-error" role="alert">
+                    Error: No fue posible completar la operación.
+                </div>
+
+                <div class="alert alert-warning" role="status">
+                    Advertencia: Existen datos pendientes de revisión.
+                </div>
+
+                <div class="code-description">
+                    Clases:
+                    <code>.alert</code>
+                    <code>.alert-success</code>
+                    <code>.alert-error</code>
+                    <code>.alert-warning</code>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 6. PALETA DE COLORES -->
+        <section class="component-section" id="colores">
+
+            <div class="section-heading">
+                <span class="section-number">06</span>
+                <div>
+                    <h2>Paleta de colores</h2>
+                    <p>Variables CSS que definen la identidad visual.</p>
+                </div>
+            </div>
+
+            <div class="component-card">
+
+                <div class="colors-grid">
+
+                    <div class="color-item">
+                        <div class="color-box color-primary"></div>
+                        <h3>Primario</h3>
+                        <p>#798FD8</p>
+                    </div>
+
+                    <div class="color-item">
+                        <div class="color-box color-secondary"></div>
+                        <h3>Secundario</h3>
+                        <p>#00C2FF</p>
+                    </div>
+
+                    <div class="color-item">
+                        <div class="color-box color-success"></div>
+                        <h3>Éxito</h3>
+                        <p>#00B894</p>
+                    </div>
+
+                    <div class="color-item">
+                        <div class="color-box color-error"></div>
+                        <h3>Error</h3>
+                        <p>#FF4757</p>
+                    </div>
+
+                    <div class="color-item">
+                        <div class="color-box color-warning"></div>
+                        <h3>Advertencia</h3>
+                        <p>#FFB020</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- 7. OBJETIVOS -->
+        <section class="objectives">
+
+            <h2>Objetivos del UI Kit</h2>
+
+            <div class="objectives-grid">
+
+                <article>
+                    <h3>Reutilización</h3>
+                    <p>
+                        Crear componentes que puedan utilizarse
+                        en diferentes módulos del sistema.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Consistencia visual</h3>
+                    <p>
+                        Mantener colores, tipografías, espacios
+                        y estilos uniformes.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Accesibilidad</h3>
+                    <p>
+                        Facilitar la navegación mediante teclado
+                        y utilizar etiquetas descriptivas.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Adaptabilidad</h3>
+                    <p>
+                        Garantizar que los componentes funcionen
+                        en computadoras, tabletas y celulares.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+
+        <h2> SISTEMA DE GESTIÓN</h2>
+
+        <p>
+            Biblioteca de componentes reutilizables
+            desarrollada con HTML5 y CSS3 puro.
+        </p>
+
+        <p class="footer-copy">
+            &copy; 2026 - Proyecto académico de Desarrollo de Sistemas Informáticos.
+        </p>
+
+    </footer>
+
+</body>
+</html>
